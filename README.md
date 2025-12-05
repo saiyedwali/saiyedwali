@@ -1,6 +1,6 @@
 
 # 💫 About Me:
-Hi 👋, I'm Wali Saiyed<br><br>Data Scientist with expertise in Python, SQL, Machine Learning,<br> and Data Visualization. Experienced in predictive modeling,<br> statistical analysis, and end-to-end ML deployment. Skilled <br>in data cleaning, feature engineering, and exploratory <br>data analysis (EDA). <br>Strong academic background (MCA with 7.5+ CGPA) and<br> hands-on project experience including house price prediction,<br> customer churn prediction, and workflow automation. <br>Seeking to apply analytical and problem-solving skills to<br> deliver measurable business impact.
+Hi 👋, I'm Wali Saiyed<br><br>Data Scientist with expertise in Python, SQL, Machine Learning,<br> and Data Visualization. Experienced in predictive modeling,<br> statistical analysis, and end-to-end ML deployment. Skilled <br>in data cleaning, feature engineering, and exploratory <br>data analysis (EDA). <br>Strong academic background (MCA with 7.5+ CGPA) and<br> hands-on project experience including house price prediction,<br> customer churn prediction. <br>Seeking to apply analytical and problem-solving skills to<br> deliver measurable business impact.
 
 
 ## 🌐 Socials:
